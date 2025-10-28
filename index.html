@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Orthodox Prayer Rope</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Virtual Orthodox Prayer Rope</h1>
+    <p>A simple digital tool for the Jesus Prayer and other short prayers.</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <label for="ropeLength">Select rope length:</label>
+      <select id="ropeLength">
+        <option value="33">33 knots</option>
+        <option value="50">50 knots</option>
+        <option value="100">100 knots</option>
+      </select>
+      <button id="resetButton">Reset</button>
+    </div>
+
+    <div id="ropeContainer" class="rope"></div>
+
+    <div class="count-display">
+      <span id="count">0</span>/<span id="total">33</span>
+    </div>
+
+    <button id="nextButton" class="next-button">Move to next knot</button>
+  </main>
+
+  <footer>
+    <p>Repeat the prayer: “Lord Jesus Christ, Son of God, have mercy on me, a sinner.”</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
